@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "On Kourovka Problem 21.2 for Alternating Groups and Finite Simple Groups of Lie Type in Characteristic Two"
+version: "1.0"
+date-released: "2026-12-04"
+authors:
+  - family-names: "Iwama"
+    given-names: "Seiichi"
+license: CC-BY-4.0
+abstract: "Kourovka Notebook Problem 21.2 (M. Amiri) asks whether a finite group G admitting a bijection onto a finite simple group S with |x| dividing |f(x)| for all x must be simple. We prove G is isomorphic to S (A) for every alternating group A_n, n >= 5 (the new part is the connected-prime-graph case, asymptotic density 1), and (B) for every finite simple group of Lie type in characteristic 2 and the Tits group. We also treat all 66 simple groups of order at most 1,980,000, all PSL(2,q) and all small Ree groups, and note that the sporadic case follows from Wang-Lv-Yan-Chen (2022). Verification scripts are included. Mathematics and code produced and cross-checked by Gemini Neon (Google) and Claude Opus 5.5 (Anthropic); relayed and released by the listed author; not checked by a human expert; not peer reviewed."
+keywords: ["Kourovka Notebook", "finite simple groups", "element orders", "alternating groups", "groups of Lie type"]
