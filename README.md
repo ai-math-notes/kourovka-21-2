@@ -26,4 +26,4 @@ The scripts are the computational checks cited in the note (for example `claude/
 - Code (`claude/`, `gemini/`): MIT, see `LICENSE-CODE`.
 
 ## How to cite
-See `CITATION.cff`.
+See `CITATION.cff`. DOI (version 1.0): [10.5281/zenodo.24815280](https://doi.org/10.5281/zenodo.24815280); all versions: [10.5281/zenodo.24815279](https://doi.org/10.5281/zenodo.24815279).
